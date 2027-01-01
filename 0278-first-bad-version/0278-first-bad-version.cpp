@@ -16,7 +16,7 @@ public:
                 ans=mid;
                 e=mid-1;
              }
-            // no need to search in left if mid is not a bad version beacuse versions after            a              bad version are bad so we should saerch in right
+         
              else{
                 s=mid+1;
 
